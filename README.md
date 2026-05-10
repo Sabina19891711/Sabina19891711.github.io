@@ -1,2 +1,2 @@
-# Sabina19891711.github.io
+# Sabina Dzhavadova
 Мой первый опубликованный сайт
